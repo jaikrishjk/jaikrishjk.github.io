@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b14">
+  <meta name="description" content="Jayakrishnan JK — AI Product Owner working across Agentic AI, Generative AI and enterprise product delivery.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jayakrishnan JK — AI Product & Enterprise Innovation">
+  <meta property="og:description" content="Turning complex enterprise problems into useful, intelligent products.">
+  <title>Jayakrishnan JK — AI Product Leader</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:#070b14; --panel:#0d1422; --panel2:#101a2b; --ink:#eef4ff;
+      --muted:#9aa9c0; --line:rgba(151,177,220,.16); --cyan:#64e6ff;
+      --blue:#6d8dff; --violet:#a78bfa; --green:#78f0c2;
+      --mono:"DM Mono",monospace; --sans:"Manrope",sans-serif;
+      --max:1160px; --ease:cubic-bezier(.2,.75,.25,1);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.65;overflow-x:hidden}
+    body::before{content:"";position:fixed;inset:0;z-index:-3;pointer-events:none;background:
+      radial-gradient(ellipse at 12% 12%,rgba(53,112,255,.16),transparent 34%),
+      radial-gradient(ellipse at 85% 28%,rgba(119,73,230,.12),transparent 34%),
+      radial-gradient(ellipse at 50% 90%,rgba(38,196,201,.08),transparent 38%),#070b14}
+    body::after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;opacity:.16;background-image:linear-gradient(rgba(148,174,220,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(148,174,220,.08) 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(to bottom,black,transparent 90%)}
+    a{color:inherit}
+    button,a{-webkit-tap-highlight-color:transparent}
+    .wrap{width:min(var(--max),calc(100% - 48px));margin-inline:auto}
+    .mono{font:11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#8da2c1}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px}
+    .eyebrow:before{content:"";width:24px;height:1px;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
+    h1,h2,h3,p{margin-top:0}
+    h1,h2,h3{line-height:1.12;letter-spacing:-.045em}
+    h1{font-size:clamp(3rem,8vw,6.8rem);font-weight:800;max-width:950px;margin:26px 0}
+    h1 .gradient,.gradient{background:linear-gradient(100deg,#f2f7ff 5%,#7feaff 48%,#a99bff 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    h2{font-size:clamp(2rem,4.5vw,3.5rem);margin-bottom:12px}
+    h3{font-size:1.35rem}
+    p{color:var(--muted)}
+    .section{padding:112px 0;border-top:1px solid var(--line);position:relative}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:44px}
+    .section-head p{max-width:440px;margin:0}
+    .nav{position:sticky;top:0;z-index:50;background:rgba(7,11,20,.72);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .nav-inner{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{text-decoration:none;font-weight:800;letter-spacing:-.04em;font-size:18px}
+    .brand span{color:var(--cyan)}
+    .nav-links{display:flex;align-items:center;gap:26px}
+    .nav-links a{font-size:13px;text-decoration:none;color:var(--muted);transition:color .25s}
+    .nav-links a:hover,.nav-links a.active{color:var(--cyan)}
+    .nav-cta{border:1px solid rgba(100,230,255,.38);padding:9px 14px;border-radius:999px;color:var(--cyan)!important}
+    .progress-track{height:2px;background:transparent}
+    .progress{height:2px;width:0;background:linear-gradient(90deg,var(--cyan),var(--violet));box-shadow:0 0 12px var(--cyan)}
+    .hero{min-height:calc(100svh - 74px);display:flex;align-items:center;padding:92px 0 100px;position:relative;isolation:isolate}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:60px;align-items:center}
+    .hero-copy{position:relative;z-index:2}
+    .hero-lede{font-size:clamp(1.05rem,2vw,1.25rem);max-width:690px;line-height:1.8}
+    .hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+    .pill{font:11px var(--mono);letter-spacing:.04em;color:#c4d2e8;border:1px solid var(--line);background:rgba(16,26,43,.62);border-radius:999px;padding:8px 12px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;border:1px solid rgba(164,187,225,.28);padding:13px 18px;border-radius:8px;font-weight:700;font-size:13px;transition:transform .25s,border-color .25s,background .25s}
+    .btn:hover{transform:translateY(-3px);border-color:var(--cyan)}
+    .btn.primary{background:linear-gradient(110deg,#56dff4,#8ca1ff);color:#07101d;border:0;box-shadow:0 8px 30px rgba(75,190,255,.18)}
+    .hero-visual{height:330px;position:relative;display:grid;place-items:center}
+    .orb{width:220px;aspect-ratio:1;border-radius:50%;position:relative;background:radial-gradient(circle at 35% 30%,rgba(129,231,255,.8),rgba(67,111,255,.35) 28%,rgba(122,88,255,.12) 58%,transparent 70%);filter:drop-shadow(0 0 48px rgba(86,151,255,.28));animation:orbFloat 7s ease-in-out infinite}
+    .orb:before,.orb:after{content:"";position:absolute;inset:-26px;border:1px solid rgba(113,207,255,.35);border-radius:50%;transform:rotateX(68deg) rotateZ(-25deg);animation:orbit 16s linear infinite}
+    .orb:after{inset:-48px;border-color:rgba(171,143,255,.24);transform:rotateX(70deg) rotateZ(55deg);animation-duration:23s;animation-direction:reverse}
+    .orb-core{position:absolute;inset:35%;border-radius:50%;background:#d7faff;box-shadow:0 0 24px 8px rgba(100,230,255,.7),0 0 70px 24px rgba(102,133,255,.35)}
+    .orbit-label{position:absolute;right:0;bottom:18px;font:10px var(--mono);color:#8da2c1;letter-spacing:.12em}
+    .scroll-cue{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;color:#71839f}
+    .scroll-cue i{width:18px;height:30px;border:1px solid rgba(155,184,225,.4);border-radius:99px;position:relative}
+    .scroll-cue i:after{content:"";position:absolute;width:3px;height:6px;border-radius:4px;background:var(--cyan);left:7px;top:6px;animation:scrollDot 1.6s infinite}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:58px;max-width:720px}
+    .stat{border-left:1px solid rgba(100,230,255,.45);padding-left:16px}
+    .stat strong{display:block;font-size:1.6rem;letter-spacing:-.05em}
+    .stat span{font:10px var(--mono);color:#8da2c1;text-transform:uppercase;letter-spacing:.08em}
+    .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .card{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:16px;padding:28px;background:linear-gradient(145deg,rgba(17,29,49,.92),rgba(10,17,30,.88));transition:transform .35s var(--ease),border-color .35s,box-shadow .35s}
+    .card:before{content:"";position:absolute;inset:0;opacity:0;background:radial-gradient(circle at var(--mx,50%) var(--my,0%),rgba(87,204,255,.13),transparent 48%);transition:opacity .35s;pointer-events:none}
+    .card:hover{transform:translateY(-7px);border-color:rgba(100,230,255,.45);box-shadow:0 18px 55px rgba(0,0,0,.22)}
+    .card:hover:before{opacity:1}
+    .card>*{position:relative}
+    .card-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:28px}
+    .index{font:11px var(--mono);color:var(--cyan)}
+    .type{font:10px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:#8da2c1}
+    .card h3{margin-bottom:12px}
+    .card p{margin-bottom:20px;font-size:14px}
+    .card ul{padding-left:18px;margin:0;color:#b5c3d8;font-size:13px;display:grid;gap:8px}
+    .card li::marker{color:var(--cyan)}
+    .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:22px}
+    .tag{font:10px var(--mono);padding:6px 9px;border:1px solid var(--line);border-radius:5px;color:#aabbd4}
+    .disclaimer{font-size:12px;color:#8092ad;margin-top:18px}
+    .expertise{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .skill{min-height:150px;border:1px solid var(--line);border-radius:13px;padding:20px;background:rgba(13,20,34,.76);transition:transform .3s,border-color .3s,background .3s}
+    .skill:hover{transform:translateY(-5px);border-color:rgba(100,230,255,.5);background:rgba(19,34,54,.9)}
+    .skill .glyph{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;color:var(--cyan);background:rgba(100,230,255,.09);border:1px solid rgba(100,230,255,.18);font:14px var(--mono);margin-bottom:20px}
+    .skill h3{font-size:14px;letter-spacing:-.02em;margin:0 0 7px}
+    .skill p{font-size:12px;margin:0;line-height:1.6}
+    .method{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;counter-reset:method}
+    .method-step{counter-increment:method;padding:20px 16px;border-top:1px solid rgba(100,230,255,.55);background:linear-gradient(180deg,rgba(18,31,51,.72),transparent)}
+    .method-step:before{content:"0" counter(method);font:11px var(--mono);color:var(--cyan)}
+    .method-step h3{font-size:16px;margin:16px 0 8px}
+    .method-step p{font-size:12px;margin:0}
+    .timeline{position:relative;max-width:900px;margin:auto;padding-left:34px}
+    .timeline:before{content:"";position:absolute;left:8px;top:5px;bottom:8px;width:2px;background:rgba(130,157,199,.17)}
+    .timeline-fill{position:absolute;left:8px;top:5px;width:2px;height:0;background:linear-gradient(var(--cyan),var(--violet));box-shadow:0 0 12px rgba(100,230,255,.7);transition:height .15s linear}
+    .milestone{position:relative;padding:0 0 34px 22px}
+    .milestone:last-child{padding-bottom:0}
+    .milestone:before{content:"";position:absolute;left:-33px;top:5px;width:13px;height:13px;border-radius:50%;background:#0a1220;border:2px solid #61738f;box-shadow:0 0 0 5px rgba(100,230,255,.04);transition:all .35s}
+    .milestone.visible:before{border-color:var(--cyan);background:var(--cyan);box-shadow:0 0 18px rgba(100,230,255,.6)}
+    .milestone .date{font:10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--cyan)}
+    .milestone h3{margin:7px 0;font-size:1.3rem}
+    .milestone .company{color:#c4d2e8;font-weight:700;font-size:13px}
+    .milestone p{font-size:13px;max-width:720px;margin:8px 0 0}
+    .now-card{border:1px solid rgba(100,230,255,.3);border-radius:14px;padding:26px;background:linear-gradient(120deg,rgba(24,53,76,.55),rgba(17,23,43,.5))}
+    .cert-row{display:flex;align-items:center;gap:16px;border:1px solid var(--line);background:rgba(13,20,34,.75);padding:18px;border-radius:12px;max-width:650px}
+    .cert-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:rgba(120,240,194,.1);color:var(--green);font:18px var(--mono)}
+    .cert-row strong{display:block;font-size:14px}
+    .cert-row span{font-size:12px;color:var(--muted)}
+    .contact-panel{border:1px solid rgba(100,230,255,.25);border-radius:20px;padding:clamp(28px,6vw,64px);background:radial-gradient(ellipse at 90% 0%,rgba(105,99,255,.16),transparent 42%),linear-gradient(135deg,rgba(16,29,49,.96),rgba(9,15,27,.96));position:relative;overflow:hidden}
+    .contact-panel:after{content:"";position:absolute;width:260px;height:260px;border:1px solid rgba(100,230,255,.12);border-radius:50%;right:-90px;bottom:-150px;box-shadow:0 0 0 35px rgba(100,230,255,.025),0 0 0 70px rgba(100,230,255,.02)}
+    .contact-panel h2{max-width:700px}
+    .contact-panel p{max-width:560px}
+    .contact-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;position:relative;z-index:1}
+    footer{padding:30px 0 48px;color:#72839d;font:10px var(--mono);letter-spacing:.06em}
+    footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .reveal{opacity:0;transform:translateY(34px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--delay,0ms)}
+    .reveal.from-left{transform:translateX(-34px)}
+    .reveal.from-right{transform:translateX(34px)}
+    .reveal.visible{opacity:1;transform:translate(0,0)}
+    .hero-enter{opacity:0;transform:translateY(22px);animation:heroIn .9s var(--ease) forwards}
+    .hero-enter.d1{animation-delay:.12s}.hero-enter.d2{animation-delay:.25s}.hero-enter.d3{animation-delay:.4s}.hero-enter.d4{animation-delay:.55s}
+    .float-chip{position:absolute;border:1px solid rgba(112,214,255,.24);background:rgba(10,20,36,.72);backdrop-filter:blur(12px);border-radius:9px;padding:9px 12px;font:10px var(--mono);color:#b8d8ed;box-shadow:0 8px 25px rgba(0,0,0,.2);animation:chipFloat 5s ease-in-out infinite}
+    .float-chip.one{top:32px;left:-4px}.float-chip.two{right:-8px;top:90px;animation-delay:-1.8s}.float-chip.three{bottom:36px;left:4px;animation-delay:-3s}
+    .status-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green);margin-right:7px}
+    @keyframes heroIn{to{opacity:1;transform:translateY(0)}}
+    @keyframes orbFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-13px) scale(1.025)}}
+    @keyframes orbit{to{transform:rotateX(68deg) rotateZ(335deg)}}
+    @keyframes chipFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+    @keyframes scrollDot{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(11px)}}
+    @media(max-width:900px){.hero-grid{grid-template-columns:1fr 230px;gap:20px}.hero-visual{transform:scale(.85)}.expertise{grid-template-columns:repeat(2,1fr)}.method{grid-template-columns:repeat(3,1fr)}}
+    @media(max-width:680px){.wrap{width:min(100% - 32px,var(--max))}.nav-inner{min-height:64px}.nav-links{gap:13px}.nav-links a{font-size:11px}.nav-links a:not(.nav-cta){display:none}.hero{min-height:auto;padding:88px 0 100px}.hero-grid{grid-template-columns:1fr}.hero-visual{height:230px;transform:scale(.82);margin-top:-5px}.hero-copy{grid-row:1}.stats{margin-top:38px}.section{padding:78px 0}.section-head{display:block}.section-head p{margin-top:12px}.cards{grid-template-columns:1fr}.expertise{grid-template-columns:repeat(2,1fr)}.method{grid-template-columns:repeat(2,1fr)}.float-chip.one{left:8px}.float-chip.two{right:8px}.float-chip.three{left:12px}}
+    @media(max-width:390px){.expertise{grid-template-columns:1fr 1fr}.skill{padding:15px}.method{grid-template-columns:1fr 1fr}.stats{gap:8px}.stat{padding-left:10px}.stat strong{font-size:1.3rem}.nav-cta{padding:7px 10px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">JK<span>.</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#work">Work</a><a href="#expertise">Expertise</a><a href="#approach">Approach</a><a href="#journey">Journey</a><a class="nav-cta" href="#contact">Let's connect ↗</a>
+      </nav>
+    </div>
+    <div class="progress-track"><div class="progress" id="progress"></div></div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="mono eyebrow hero-enter">AI PRODUCT · ENTERPRISE TECHNOLOGY · CHENNAI, INDIA</div>
+          <h1 class="hero-enter d1">Turning complex problems into <span class="gradient">intelligent products.</span></h1>
+          <p class="hero-lede hero-enter d2">I work at the intersection of product strategy, enterprise technology and applied AI — shaping ideas into useful experiences, clear workflows and products teams can deliver.</p>
+          <div class="hero-meta hero-enter d3">
+            <span class="pill">GenAI & LLMs</span><span class="pill">Agentic AI</span><span class="pill">Product Strategy</span><span class="pill">Enterprise Platforms</span>
+          </div>
+          <div class="hero-actions hero-enter d4">
+            <a class="btn primary" href="#work">Explore selected work <span>↘</span></a>
+            <a class="btn" href="https://www.linkedin.com/in/jaikrish92" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+          </div>
+          <div class="stats hero-enter d4">
+            <div class="stat"><strong>12+</strong><span>Years in technology & delivery</span></div>
+            <div class="stat"><strong>5 yrs</strong><span>Accenture experience</span></div>
+            <div class="stat"><strong>AI</strong><span>Current product focus</span></div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="float-chip one"><span class="status-dot"></span>PRODUCT THINKING</div>
+          <div class="float-chip two">AI × WORKFLOWS</div>
+          <div class="float-chip three">IDEA → EXECUTION</div>
+          <div class="orb"><div class="orb-core"></div></div>
+          <div class="orbit-label">SYSTEMS · PEOPLE · PRODUCTS</div>
+        </div>
+      </div>
+      <div class="scroll-cue mono"><i></i> SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><div class="mono eyebrow">01 / SELECTED EXPERIENCE</div><h2>Product work, <span class="gradient">without the noise.</span></h2></div>
+          <p>Illustrative, anonymised case studies focused on product challenges, decisions and contributions — not client identities or confidential implementation details.</p>
+        </div>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card-top"><span class="index">CASE / 01</span><span class="type">Generative AI</span></div>
+            <h3>Enterprise AI self-service</h3>
+            <p>Shaping an AI-assisted self-service experience that helps employees find trusted information and navigate common service workflows through natural language.</p>
+            <ul><li>Translated user and stakeholder needs into a coherent product experience.</li><li>Defined knowledge-led response behaviour and workflow requirements.</li><li>Aligned product scope with enterprise service processes and delivery teams.</li></ul>
+            <div class="tags"><span class="tag">GenAI</span><span class="tag">Knowledge experiences</span><span class="tag">Product ownership</span></div>
+          </article>
+          <article class="card reveal" style="--delay:100ms">
+            <div class="card-top"><span class="index">CASE / 02</span><span class="type">Conversational AI</span></div>
+            <h3>Voice-based workflow automation</h3>
+            <p>Defining a conversational AI experience that supports structured outbound interactions, knowledge-based responses and clear outcome capture.</p>
+            <ul><li>Mapped conversation stages, user intents and expected outcomes.</li><li>Translated knowledge retrieval and response requirements into product scenarios.</li><li>Worked across stakeholders to clarify experience and validation needs.</li></ul>
+            <div class="tags"><span class="tag">Voice AI</span><span class="tag">Conversation design</span><span class="tag">Knowledge retrieval</span></div>
+          </article>
+          <article class="card reveal">
+            <div class="card-top"><span class="index">CASE / 03</span><span class="type">Agentic AI</span></div>
+            <h3>Multi-agent workflow design</h3>
+            <p>Exploring how complex document-centric workflows can be decomposed into specialised agent responsibilities with controlled hand-offs.</p>
+            <ul><li>Clarified agent responsibilities and workflow boundaries.</li><li>Separated task execution, validation and orchestration concerns.</li><li>Considered reliability, traceability and human oversight in the product approach.</li></ul>
+            <div class="tags"><span class="tag">Agentic AI</span><span class="tag">Orchestration</span><span class="tag">Workflow design</span></div>
+          </article>
+          <article class="card reveal" style="--delay:100ms">
+            <div class="card-top"><span class="index">CASE / 04</span><span class="type">AI Platform</span></div>
+            <h3>Enterprise AI discovery & governance</h3>
+            <p>Contributing to a unified platform experience for discovering, understanding and managing enterprise AI capabilities across their lifecycle.</p>
+            <ul><li>Structured capability requirements, information architecture and phased scope.</li><li>Defined functional expectations for metadata, relationships and access.</li><li>Maintained traceability between product decisions, requirements and delivery items.</li></ul>
+            <div class="tags"><span class="tag">AI platforms</span><span class="tag">Governance</span><span class="tag">Product discovery</span></div>
+          </article>
+          <article class="card reveal">
+            <div class="card-top"><span class="index">CASE / 05</span><span class="type">Data & Insights</span></div>
+            <h3>Executive insights experience</h3>
+            <p>Defining leadership-facing visibility into enterprise technology assets through consistent information, review workflows and clear reporting requirements.</p>
+            <ul><li>Translated reporting needs into functional views and data expectations.</li><li>Aligned definitions and consistency across connected information sources.</li><li>Documented validation, review and publication requirements.</li></ul>
+            <div class="tags"><span class="tag">Product analytics</span><span class="tag">Data alignment</span><span class="tag">Governance</span></div>
+          </article>
+          <article class="card reveal" style="--delay:100ms">
+            <div class="card-top"><span class="index">CASE / 06</span><span class="type">Enterprise Data</span></div>
+            <h3>Global data integration</h3>
+            <p>Working across complex enterprise data requirements, mapping specifications and cross-functional delivery to support accurate downstream consumption.</p>
+            <ul><li>Converted business rules and source-to-target needs into structured specifications.</li><li>Coordinated clarification across business and technical teams.</li><li>Supported validation, release readiness and issue resolution.</li></ul>
+            <div class="tags"><span class="tag">Data mapping</span><span class="tag">Business analysis</span><span class="tag">Integration</span></div>
+          </article>
+        </div>
+        <p class="disclaimer reveal">Public portfolio note: case studies are intentionally generalised. Specific client names, internal product names, proprietary architecture, confidential workflows and non-public metrics are excluded.</p>
+      </div>
+    </section>
+
+    <section class="section" id="expertise">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><div class="mono eyebrow">02 / CORE CAPABILITIES</div><h2>Where product meets <span class="gradient">technology.</span></h2></div>
+          <p>Connecting business context, product direction and cross-functional execution — from early discovery through delivery and learning.</p>
+        </div>
+        <div class="expertise">
+          <article class="skill reveal"><div class="glyph">01</div><h3>AI Product Strategy</h3><p>Problem framing, product vision, opportunity shaping and MVP definition.</p></article>
+          <article class="skill reveal" style="--delay:60ms"><div class="glyph">02</div><h3>Agentic AI</h3><p>Agent responsibilities, orchestration concepts, workflow boundaries and oversight.</p></article>
+          <article class="skill reveal" style="--delay:120ms"><div class="glyph">03</div><h3>GenAI & LLMs</h3><p>Knowledge-led experiences, conversational workflows and applied AI use cases.</p></article>
+          <article class="skill reveal" style="--delay:180ms"><div class="glyph">04</div><h3>Product Discovery</h3><p>Stakeholder needs, user journeys, problem definition and prioritisation.</p></article>
+          <article class="skill reveal"><div class="glyph">05</div><h3>Roadmaps & Backlogs</h3><p>Phased roadmaps, release scope, features, stories and acceptance criteria.</p></article>
+          <article class="skill reveal" style="--delay:60ms"><div class="glyph">06</div><h3>Enterprise Platforms</h3><p>Workflow integration, data dependencies, governance and platform thinking.</p></article>
+          <article class="skill reveal" style="--delay:120ms"><div class="glyph">07</div><h3>Agile & SAFe Delivery</h3><p>Cross-functional execution, sprint planning, UAT and release readiness.</p></article>
+          <article class="skill reveal" style="--delay:180ms"><div class="glyph">08</div><h3>Stakeholder Leadership</h3><p>Business, design, architecture, engineering and leadership alignment.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="approach">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><div class="mono eyebrow">03 / PRODUCT APPROACH</div><h2>From ambiguity to <span class="gradient">momentum.</span></h2></div>
+          <p>A practical approach to building products: understand the work, make the problem clear, define a thin slice and learn from delivery.</p>
+        </div>
+        <div class="method">
+          <article class="method-step reveal"><h3>Understand</h3><p>Map users, workflows, constraints and the problem worth solving.</p></article>
+          <article class="method-step reveal" style="--delay:70ms"><h3>Define</h3><p>Set product outcomes, capability boundaries and a clear MVP.</p></article>
+          <article class="method-step reveal" style="--delay:140ms"><h3>Prioritise</h3><p>Sequence value, dependencies, risk and delivery effort.</p></article>
+          <article class="method-step reveal" style="--delay:210ms"><h3>Deliver</h3><p>Align teams around requirements, acceptance and release readiness.</p></article>
+          <article class="method-step reveal" style="--delay:280ms"><h3>Learn</h3><p>Validate outcomes, inspect feedback and evolve the roadmap.</p></article>
+        </div>
+        <div class="reveal" style="margin-top:34px"><span class="mono">WORKING TOOLKIT</span><p style="margin:10px 0 0">Jira · Azure DevOps · ServiceNow · Power BI · Figma · Kiro · Agile / SAFe</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="journey">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><div class="mono eyebrow">04 / PROFESSIONAL JOURNEY</div><h2>One thread. <span class="gradient">Different problems.</span></h2></div>
+          <p>12+ years across technology, business analysis, product ownership and enterprise AI initiatives.</p>
+        </div>
+        <div class="timeline" id="timeline">
+          <div class="timeline-fill" id="timelineFill"></div>
+          <article class="milestone reveal">
+            <span class="date">2015 — 2017</span><h3>Technical Business Analyst</h3><div class="company">Tata Consultancy Services · Chennai</div>
+            <p>Built a foundation in enterprise data and technology delivery, translating operational requirements into structured specifications and working between business and technical teams.</p>
+          </article>
+          <article class="milestone reveal">
+            <span class="date">2017 — 2020</span><h3>Product Owner</h3><div class="company">Cognizant Technology Solutions · Chennai</div>
+            <p>Moved into product ownership across enterprise initiatives, contributing to product direction, requirements, mapping specifications, stakeholder alignment and UAT.</p>
+          </article>
+          <article class="milestone reveal">
+            <span class="date">2020 — 2021</span><h3>Senior Business Analyst</h3><div class="company">Standard Chartered · Chennai</div>
+            <p>Worked on data and reporting initiatives, impact analysis, requirements, Scrum ceremonies and release coordination in a complex enterprise environment.</p>
+          </article>
+          <article class="milestone reveal">
+            <span class="date">DEC 2021 — PRESENT</span><h3>Product Owner · AI & Agentic AI Solutions</h3><div class="company">Accenture · Chennai</div>
+            <div class="now-card">
+              <p style="margin:0">Leading product definition and cross-functional execution across enterprise AI initiatives. Working across discovery, product vision, workflow definition, backlog prioritisation, acceptance criteria, validation and release planning.</p>
+              <div class="tags"><span class="tag">GenAI</span><span class="tag">Agentic AI</span><span class="tag">Product strategy</span><span class="tag">Enterprise platforms</span></div>
+            </div>
+          </article>
+        </div>
+        <div class="reveal" style="margin-top:42px">
+          <div class="mono" style="margin-bottom:14px">EDUCATION</div>
+          <p>B.Tech — Information and Communication Technology · SASTRA University · 2013</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="learning">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><div class="mono eyebrow">05 / CONTINUOUS LEARNING</div><h2>Staying curious. <span class="gradient">Building forward.</span></h2></div>
+          <p>Continuously developing practical knowledge across AI product development and emerging ways of working.</p>
+        </div>
+        <div class="cert-row reveal">
+          <div class="cert-icon">✦</div>
+          <div><strong>OpenAI Codex Solutions Practitioner</strong><span>Agentic AI Product Development · Completed December 2026</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="contact-panel reveal">
+          <div class="mono eyebrow">06 / LET'S CONNECT</div>
+          <h2>Good products start with <span class="gradient">good conversations.</span></h2>
+          <p>Interested in AI product leadership, Agentic AI, enterprise platforms and turning complex workflows into useful products? Let's connect.</p>
+          <div class="contact-links">
+            <a class="btn primary" href="mailto:jaikrish92@gmail.com">Email me ↗</a>
+            <a class="btn" href="https://www.linkedin.com/in/jaikrish92" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a class="btn" href="Jayakrishnan_M_Resume_2026_Updated.pdf">Resume PDF ↓</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><span>© <span id="year"></span> JAYAKRISHNAN JK</span><span>BUILT AROUND PEOPLE, PRODUCTS & POSSIBILITY.</span></div></footer>
+
+  <script>
+    (() => {
+      const progress = document.getElementById('progress');
+      const fill = document.getElementById('timelineFill');
+      const timeline = document.getElementById('timeline');
+      const milestones = [...document.querySelectorAll('.milestone')];
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      const updateScroll = () => {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        progress.style.width = `${max > 0 ? (doc.scrollTop / max) * 100 : 0}%`;
+
+        if (timeline && fill) {
+          const rect = timeline.getBoundingClientRect();
+          const viewport = window.innerHeight;
+          const travelled = Math.min(Math.max(viewport * 0.72 - rect.top, 0), rect.height);
+          fill.style.height = `${travelled}px`;
+        }
+      };
+
+      if (!reduceMotion && 'IntersectionObserver' in window) {
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -45px 0px' });
+
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        const milestoneObserver = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) entry.target.classList.add('visible');
+          });
+        }, { threshold: 0.35 });
+        milestones.forEach(el => milestoneObserver.observe(el));
+      } else {
+        document.querySelectorAll('.reveal,.milestone').forEach(el => el.classList.add('visible'));
+      }
+
+      window.addEventListener('scroll', updateScroll, { passive: true });
+      window.addEventListener('resize', updateScroll);
+      updateScroll();
+
+      document.querySelectorAll('.card').forEach(card => {
+        card.addEventListener('pointermove', event => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--mx', `${event.clientX - rect.left}px`);
+          card.style.setProperty('--my', `${event.clientY - rect.top}px`);
+        });
+      });
+
+      const sections = [...document.querySelectorAll('main section[id]')];
+      const navLinks = [...document.querySelectorAll('.nav-links a[href^="#"]')];
+      if ('IntersectionObserver' in window) {
+        const navObserver = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === `#${entry.target.id}`));
+            }
+          });
+        }, { rootMargin: '-35% 0px -55% 0px' });
+        sections.forEach(section => navObserver.observe(section));
+      }
+    })();
+  </script>
+</body>
+</html>
